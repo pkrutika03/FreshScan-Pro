@@ -1,0 +1,366 @@
+food_info = {
+    "apple": {
+        "fresh": {
+            "storage": "Store in a cool, dry place or refrigerate.",
+            "storage_location": "Refrigerator or fruit basket",
+            "ideal_temperature": "2–5°C",
+            "shelf_life": "5–7 days",
+            "food_safety": "✅ Safe to consume.",
+            "recommended_action": "Wash before eating.",
+            "freshness_score": 98,
+            "nutrition": ['Vitamin C', 'Fiber', 'Potassium'],
+            "best_use": ['Fresh eating', 'Fruit salad', 'Juice'],
+            "ai_explanation": "The AI detected healthy colour, firm texture and no visible spoilage on the apple."
+        },
+        "rotten": {
+            "storage": "Discard immediately. Do not store.",
+            "storage_location": "Not applicable",
+            "ideal_temperature": "Not applicable",
+            "shelf_life": "Expired",
+            "food_safety": "⚠ Not recommended for consumption.",
+            "recommended_action": "Dispose safely and avoid cross-contamination.",
+            "freshness_score": 10,
+            "nutrition": [],
+            "best_use": ["Discard safely"],
+            "ai_explanation": "The AI detected discoloration, decay, mold or texture degradation indicating spoilage in the apple."
+        },
+    },
+    "banana": {
+        "fresh": {
+            "storage": "Store at room temperature until ripe.",
+            "storage_location": "Kitchen counter",
+            "ideal_temperature": "18–22°C",
+            "shelf_life": "2–5 days",
+            "food_safety": "✅ Safe to consume.",
+            "recommended_action": "Wash before eating.",
+            "freshness_score": 98,
+            "nutrition": ['Potassium', 'Vitamin B6', 'Vitamin C'],
+            "best_use": ['Smoothies', 'Milkshakes', 'Fresh eating'],
+            "ai_explanation": "The AI detected healthy colour, firm texture and no visible spoilage on the banana."
+        },
+        "rotten": {
+            "storage": "Discard immediately. Do not store.",
+            "storage_location": "Not applicable",
+            "ideal_temperature": "Not applicable",
+            "shelf_life": "Expired",
+            "food_safety": "⚠ Not recommended for consumption.",
+            "recommended_action": "Dispose safely and avoid cross-contamination.",
+            "freshness_score": 10,
+            "nutrition": [],
+            "best_use": ["Discard safely"],
+            "ai_explanation": "The AI detected discoloration, decay, mold or texture degradation indicating spoilage in the banana."
+        },
+    },
+    "bell_pepper": {
+        "fresh": {
+            "storage": "Keep refrigerated.",
+            "storage_location": "Vegetable drawer",
+            "ideal_temperature": "4°C",
+            "shelf_life": "5–7 days",
+            "food_safety": "✅ Safe to consume.",
+            "recommended_action": "Wash before eating.",
+            "freshness_score": 98,
+            "nutrition": ['Vitamin C', 'Vitamin A', 'Antioxidants'],
+            "best_use": ['Salads', 'Cooking', 'Stuffed peppers'],
+            "ai_explanation": "The AI detected healthy colour, firm texture and no visible spoilage on the bell pepper."
+        },
+        "rotten": {
+            "storage": "Discard immediately. Do not store.",
+            "storage_location": "Not applicable",
+            "ideal_temperature": "Not applicable",
+            "shelf_life": "Expired",
+            "food_safety": "⚠ Not recommended for consumption.",
+            "recommended_action": "Dispose safely and avoid cross-contamination.",
+            "freshness_score": 10,
+            "nutrition": [],
+            "best_use": ["Discard safely"],
+            "ai_explanation": "The AI detected discoloration, decay, mold or texture degradation indicating spoilage in the bell pepper."
+        },
+    },
+    "carrot": {
+        "fresh": {
+            "storage": "Keep refrigerated.",
+            "storage_location": "Vegetable drawer",
+            "ideal_temperature": "4°C",
+            "shelf_life": "2–3 weeks",
+            "food_safety": "✅ Safe to consume.",
+            "recommended_action": "Wash before eating.",
+            "freshness_score": 98,
+            "nutrition": ['Vitamin A', 'Fiber', 'Potassium'],
+            "best_use": ['Salads', 'Cooking', 'Juice'],
+            "ai_explanation": "The AI detected healthy colour, firm texture and no visible spoilage on the carrot."
+        },
+        "rotten": {
+            "storage": "Discard immediately. Do not store.",
+            "storage_location": "Not applicable",
+            "ideal_temperature": "Not applicable",
+            "shelf_life": "Expired",
+            "food_safety": "⚠ Not recommended for consumption.",
+            "recommended_action": "Dispose safely and avoid cross-contamination.",
+            "freshness_score": 10,
+            "nutrition": [],
+            "best_use": ["Discard safely"],
+            "ai_explanation": "The AI detected discoloration, decay, mold or texture degradation indicating spoilage in the carrot."
+        },
+    },
+    "cucumber": {
+        "fresh": {
+            "storage": "Keep refrigerated.",
+            "storage_location": "Vegetable drawer",
+            "ideal_temperature": "7–10°C",
+            "shelf_life": "5–7 days",
+            "food_safety": "✅ Safe to consume.",
+            "recommended_action": "Wash before eating.",
+            "freshness_score": 98,
+            "nutrition": ['Vitamin K', 'Water', 'Potassium'],
+            "best_use": ['Salads', 'Sandwiches', 'Fresh eating'],
+            "ai_explanation": "The AI detected healthy colour, firm texture and no visible spoilage on the cucumber."
+        },
+        "rotten": {
+            "storage": "Discard immediately. Do not store.",
+            "storage_location": "Not applicable",
+            "ideal_temperature": "Not applicable",
+            "shelf_life": "Expired",
+            "food_safety": "⚠ Not recommended for consumption.",
+            "recommended_action": "Dispose safely and avoid cross-contamination.",
+            "freshness_score": 10,
+            "nutrition": [],
+            "best_use": ["Discard safely"],
+            "ai_explanation": "The AI detected discoloration, decay, mold or texture degradation indicating spoilage in the cucumber."
+        },
+    },
+    "grape": {
+        "fresh": {
+            "storage": "Refrigerate in a ventilated container.",
+            "storage_location": "Refrigerator",
+            "ideal_temperature": "0–4°C",
+            "shelf_life": "5–10 days",
+            "food_safety": "✅ Safe to consume.",
+            "recommended_action": "Wash before eating.",
+            "freshness_score": 98,
+            "nutrition": ['Vitamin C', 'Vitamin K', 'Antioxidants'],
+            "best_use": ['Fresh eating', 'Juice', 'Desserts'],
+            "ai_explanation": "The AI detected healthy colour, firm texture and no visible spoilage on the grape."
+        },
+        "rotten": {
+            "storage": "Discard immediately. Do not store.",
+            "storage_location": "Not applicable",
+            "ideal_temperature": "Not applicable",
+            "shelf_life": "Expired",
+            "food_safety": "⚠ Not recommended for consumption.",
+            "recommended_action": "Dispose safely and avoid cross-contamination.",
+            "freshness_score": 10,
+            "nutrition": [],
+            "best_use": ["Discard safely"],
+            "ai_explanation": "The AI detected discoloration, decay, mold or texture degradation indicating spoilage in the grape."
+        },
+    },
+    "guava": {
+        "fresh": {
+            "storage": "Store at room temperature until ripe, then refrigerate.",
+            "storage_location": "Counter/Refrigerator",
+            "ideal_temperature": "4–8°C",
+            "shelf_life": "3–5 days",
+            "food_safety": "✅ Safe to consume.",
+            "recommended_action": "Wash before eating.",
+            "freshness_score": 98,
+            "nutrition": ['Vitamin C', 'Fiber', 'Folate'],
+            "best_use": ['Fresh eating', 'Juice', 'Smoothies'],
+            "ai_explanation": "The AI detected healthy colour, firm texture and no visible spoilage on the guava."
+        },
+        "rotten": {
+            "storage": "Discard immediately. Do not store.",
+            "storage_location": "Not applicable",
+            "ideal_temperature": "Not applicable",
+            "shelf_life": "Expired",
+            "food_safety": "⚠ Not recommended for consumption.",
+            "recommended_action": "Dispose safely and avoid cross-contamination.",
+            "freshness_score": 10,
+            "nutrition": [],
+            "best_use": ["Discard safely"],
+            "ai_explanation": "The AI detected discoloration, decay, mold or texture degradation indicating spoilage in the guava."
+        },
+    },
+    "jujube": {
+        "fresh": {
+            "storage": "Keep refrigerated after ripening.",
+            "storage_location": "Refrigerator",
+            "ideal_temperature": "4°C",
+            "shelf_life": "5–7 days",
+            "food_safety": "✅ Safe to consume.",
+            "recommended_action": "Wash before eating.",
+            "freshness_score": 98,
+            "nutrition": ['Vitamin C', 'Fiber', 'Antioxidants'],
+            "best_use": ['Fresh eating', 'Tea', 'Snacks'],
+            "ai_explanation": "The AI detected healthy colour, firm texture and no visible spoilage on the jujube."
+        },
+        "rotten": {
+            "storage": "Discard immediately. Do not store.",
+            "storage_location": "Not applicable",
+            "ideal_temperature": "Not applicable",
+            "shelf_life": "Expired",
+            "food_safety": "⚠ Not recommended for consumption.",
+            "recommended_action": "Dispose safely and avoid cross-contamination.",
+            "freshness_score": 10,
+            "nutrition": [],
+            "best_use": ["Discard safely"],
+            "ai_explanation": "The AI detected discoloration, decay, mold or texture degradation indicating spoilage in the jujube."
+        },
+    },
+    "mango": {
+        "fresh": {
+            "storage": "Store at room temperature until ripe.",
+            "storage_location": "Counter",
+            "ideal_temperature": "20–25°C",
+            "shelf_life": "4–6 days",
+            "food_safety": "✅ Safe to consume.",
+            "recommended_action": "Wash before eating.",
+            "freshness_score": 98,
+            "nutrition": ['Vitamin A', 'Vitamin C', 'Folate'],
+            "best_use": ['Fresh eating', 'Shakes', 'Desserts'],
+            "ai_explanation": "The AI detected healthy colour, firm texture and no visible spoilage on the mango."
+        },
+        "rotten": {
+            "storage": "Discard immediately. Do not store.",
+            "storage_location": "Not applicable",
+            "ideal_temperature": "Not applicable",
+            "shelf_life": "Expired",
+            "food_safety": "⚠ Not recommended for consumption.",
+            "recommended_action": "Dispose safely and avoid cross-contamination.",
+            "freshness_score": 10,
+            "nutrition": [],
+            "best_use": ["Discard safely"],
+            "ai_explanation": "The AI detected discoloration, decay, mold or texture degradation indicating spoilage in the mango."
+        },
+    },
+    "orange": {
+        "fresh": {
+            "storage": "Store in a cool place or refrigerate.",
+            "storage_location": "Refrigerator",
+            "ideal_temperature": "4–8°C",
+            "shelf_life": "2–3 weeks",
+            "food_safety": "✅ Safe to consume.",
+            "recommended_action": "Wash before eating.",
+            "freshness_score": 98,
+            "nutrition": ['Vitamin C', 'Fiber', 'Calcium'],
+            "best_use": ['Juice', 'Fresh eating', 'Salads'],
+            "ai_explanation": "The AI detected healthy colour, firm texture and no visible spoilage on the orange."
+        },
+        "rotten": {
+            "storage": "Discard immediately. Do not store.",
+            "storage_location": "Not applicable",
+            "ideal_temperature": "Not applicable",
+            "shelf_life": "Expired",
+            "food_safety": "⚠ Not recommended for consumption.",
+            "recommended_action": "Dispose safely and avoid cross-contamination.",
+            "freshness_score": 10,
+            "nutrition": [],
+            "best_use": ["Discard safely"],
+            "ai_explanation": "The AI detected discoloration, decay, mold or texture degradation indicating spoilage in the orange."
+        },
+    },
+    "pomegranate": {
+        "fresh": {
+            "storage": "Refrigerate after cutting.",
+            "storage_location": "Refrigerator",
+            "ideal_temperature": "4°C",
+            "shelf_life": "2–3 weeks",
+            "food_safety": "✅ Safe to consume.",
+            "recommended_action": "Wash before eating.",
+            "freshness_score": 98,
+            "nutrition": ['Vitamin C', 'Vitamin K', 'Antioxidants'],
+            "best_use": ['Fresh eating', 'Juice', 'Salads'],
+            "ai_explanation": "The AI detected healthy colour, firm texture and no visible spoilage on the pomegranate."
+        },
+        "rotten": {
+            "storage": "Discard immediately. Do not store.",
+            "storage_location": "Not applicable",
+            "ideal_temperature": "Not applicable",
+            "shelf_life": "Expired",
+            "food_safety": "⚠ Not recommended for consumption.",
+            "recommended_action": "Dispose safely and avoid cross-contamination.",
+            "freshness_score": 10,
+            "nutrition": [],
+            "best_use": ["Discard safely"],
+            "ai_explanation": "The AI detected discoloration, decay, mold or texture degradation indicating spoilage in the pomegranate."
+        },
+    },
+    "potato": {
+        "fresh": {
+            "storage": "Store in a cool, dark, dry place.",
+            "storage_location": "Pantry",
+            "ideal_temperature": "7–10°C",
+            "shelf_life": "2–4 weeks",
+            "food_safety": "✅ Safe to consume.",
+            "recommended_action": "Wash before eating.",
+            "freshness_score": 98,
+            "nutrition": ['Vitamin C', 'Potassium', 'Vitamin B6'],
+            "best_use": ['Boiling', 'Baking', 'Frying'],
+            "ai_explanation": "The AI detected healthy colour, firm texture and no visible spoilage on the potato."
+        },
+        "rotten": {
+            "storage": "Discard immediately. Do not store.",
+            "storage_location": "Not applicable",
+            "ideal_temperature": "Not applicable",
+            "shelf_life": "Expired",
+            "food_safety": "⚠ Not recommended for consumption.",
+            "recommended_action": "Dispose safely and avoid cross-contamination.",
+            "freshness_score": 10,
+            "nutrition": [],
+            "best_use": ["Discard safely"],
+            "ai_explanation": "The AI detected discoloration, decay, mold or texture degradation indicating spoilage in the potato."
+        },
+    },
+    "strawberry": {
+        "fresh": {
+            "storage": "Keep refrigerated.",
+            "storage_location": "Refrigerator",
+            "ideal_temperature": "2–4°C",
+            "shelf_life": "2–3 days",
+            "food_safety": "✅ Safe to consume.",
+            "recommended_action": "Wash before eating.",
+            "freshness_score": 98,
+            "nutrition": ['Vitamin C', 'Fiber', 'Antioxidants'],
+            "best_use": ['Fresh eating', 'Desserts', 'Smoothies'],
+            "ai_explanation": "The AI detected healthy colour, firm texture and no visible spoilage on the strawberry."
+        },
+        "rotten": {
+            "storage": "Discard immediately. Do not store.",
+            "storage_location": "Not applicable",
+            "ideal_temperature": "Not applicable",
+            "shelf_life": "Expired",
+            "food_safety": "⚠ Not recommended for consumption.",
+            "recommended_action": "Dispose safely and avoid cross-contamination.",
+            "freshness_score": 10,
+            "nutrition": [],
+            "best_use": ["Discard safely"],
+            "ai_explanation": "The AI detected discoloration, decay, mold or texture degradation indicating spoilage in the strawberry."
+        },
+    },
+    "tomato": {
+        "fresh": {
+            "storage": "Store at room temperature until ripe.",
+            "storage_location": "Counter",
+            "ideal_temperature": "18–22°C",
+            "shelf_life": "4–7 days",
+            "food_safety": "✅ Safe to consume.",
+            "recommended_action": "Wash before eating.",
+            "freshness_score": 98,
+            "nutrition": ['Vitamin C', 'Lycopene', 'Potassium'],
+            "best_use": ['Salads', 'Cooking', 'Sauces'],
+            "ai_explanation": "The AI detected healthy colour, firm texture and no visible spoilage on the tomato."
+        },
+        "rotten": {
+            "storage": "Discard immediately. Do not store.",
+            "storage_location": "Not applicable",
+            "ideal_temperature": "Not applicable",
+            "shelf_life": "Expired",
+            "food_safety": "⚠ Not recommended for consumption.",
+            "recommended_action": "Dispose safely and avoid cross-contamination.",
+            "freshness_score": 10,
+            "nutrition": [],
+            "best_use": ["Discard safely"],
+            "ai_explanation": "The AI detected discoloration, decay, mold or texture degradation indicating spoilage in the tomato."
+        },
+    },
+}
